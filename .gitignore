@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local data (your trades and screenshots never leave your machine)
+backend/app/storage/db/*.db
+backend/app/storage/db/*.db.bak
+backend/app/storage/db/*.db.tmp
+backend/app/storage/*.json
+backend/app/uploads/*
+!backend/app/uploads/.gitkeep
+
+# Node
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+*.tsbuildinfo
+
+# OS / editor
+.DS_Store
+.cursor/
+.vscode/
