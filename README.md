@@ -6,7 +6,7 @@ You log each trade with a setup tag, notes, and a screenshot. Oyster works out y
 
 I started it in December 2025, and by February 2026 the journal, stats, and AI reviews were working in a private repo. I kept adding to it and published it here in September 2026. The earlier commits are still private because they have my own trade data and chart screenshots in them, so the history here starts with the published version.
 
-![Analytics page](docs/images/analytics.png)
+![P&L over time on the analytics page, shown with the demo trades](docs/images/pnl-over-time.png)
 
 ## What it does
 
