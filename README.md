@@ -4,7 +4,7 @@ A trading journal I built to figure out which of my setups actually make money.
 
 You log each trade with a setup tag, notes, and a screenshot. Oyster works out your win rate, streaks, and risk numbers, and shows you where you're leaking. Optionally, an AI reviews individual trades and writes a weekly summary. Everything runs locally, so your trades never leave your machine.
 
-I started it in December 2025, and by February 2026 the journal, stats, and AI reviews were working in a private repo. I kept adding to it and published it here in September 2026.
+I started it in December 2025, and by February 2026 the journal, stats, and AI reviews were working in a private repo. I kept adding to it and published it here in September 2026. The earlier commits are still private because they have my own trade data and chart screenshots in them, so the history here starts with the published version.
 
 ![Analytics page](docs/images/analytics.png)
 
